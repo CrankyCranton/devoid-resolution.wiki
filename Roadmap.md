@@ -1,0 +1,6 @@
+- [ ] Learn a state machine plugin and resolve on enemy creation workflow.
+- [ ] Implement the corruption/mercy kill system.
+- [ ] Work out an inventory/item system.
+- [ ] Create some items, enemies, etc., and balance & test.
+- [ ] Create proc. gen. map if it seems useful.
+- [ ] TBD.
