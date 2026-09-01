@@ -1,6 +1,9 @@
-- [x] Learn a state machine plugin and resolve on enemy creation workflow.
-- [x] Implement the corruption/mercy kill system.
-- [ ] Work out an inventory/item system.
+- [ ] Sort out the heart -> karma -> adrenaline -> corruption -> infamy system.
+- [ ] Implement bleed condition/status.
 - [ ] Create some items, enemies, etc., and balance & test.
+- [ ] Draw a basic enemy.
+- [ ] Create procedural animations for the basic enemy.
+- [ ] Create sub-inventories (bags, guns) and full-slot items.
+- [ ] Resolve & code a hand slot/hotbar system.
 - [ ] Create proc. gen. map if it seems useful.
 - [ ] TBD.
