@@ -5,5 +5,6 @@
 - [ ] Create procedural animations for the basic enemy.
 - [ ] Create sub-inventories (bags, guns) and full-slot items.
 - [ ] Resolve & code a hand slot/hotbar system.
+- [ ] Lighting/visibility/shadow system.
 - [ ] Create proc. gen. map if it seems useful.
 - [ ] TBD.
