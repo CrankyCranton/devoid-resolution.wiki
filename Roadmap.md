@@ -1,5 +1,5 @@
 - [ ] Sort out the heart -> karma -> adrenaline -> corruption -> infamy system.
-- [ ] Implement bleed condition/status.
+- [x] Implement bleed condition/status.
 - [ ] Create some items, enemies, etc., and balance & test.
 - [ ] Draw a basic enemy.
 - [ ] Create procedural animations for the basic enemy.
