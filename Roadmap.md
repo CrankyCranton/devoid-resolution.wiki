@@ -1,9 +1,8 @@
-- [ ] Balance the soul -> karma -> adrenaline, corruption, infamy system.
+- [ ] Complete items system
+- [ ] Create sub-inventories (bags, guns).
 - [ ] Create some items, enemies, etc., and balance & test.
 - [ ] Draw a basic enemy.
 - [ ] Create procedural animations for the basic enemy.
-- [ ] Create sub-inventories (bags, guns) and full-slot items.
-- [ ] Resolve & code a hand slot/hotbar system.
 - [ ] Lighting/visibility/shadow system.
 - [ ] Create proc. gen. map if it seems useful.
 - [ ] TBD.
